@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300" role="img" aria-label="Rice and lentils">
+<rect width="600" height="300" fill="#4a3b1d"/>
+<text x="300" y="55" text-anchor="middle" font-family="Georgia,serif" font-size="32" fill="#E8B04A">Rice and lentils</text>
+<ellipse cx="300" cy="225" rx="230" ry="40" fill="#F6EFDD"/>
+<path d="M130 200 q170 -130 340 0 z" fill="#FBF5E3"/><circle cx="230" cy="175" r="10" fill="#b5651d"/><circle cx="270" cy="160" r="10" fill="#b5651d"/><circle cx="310" cy="150" r="10" fill="#c97a2a"/><circle cx="350" cy="162" r="10" fill="#b5651d"/><circle cx="390" cy="180" r="10" fill="#c97a2a"/>
+</svg>

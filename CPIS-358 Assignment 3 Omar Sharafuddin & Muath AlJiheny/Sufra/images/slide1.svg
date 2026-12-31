@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300" role="img" aria-label="Fresh bread">
+<rect width="600" height="300" fill="#2F4A3A"/>
+<text x="300" y="55" text-anchor="middle" font-family="Georgia,serif" font-size="32" fill="#E8B04A">Fresh bread</text>
+<ellipse cx="300" cy="225" rx="230" ry="40" fill="#F6EFDD"/>
+<ellipse cx="200" cy="170" rx="85" ry="42" fill="#C98B3C"/><ellipse cx="310" cy="160" rx="80" ry="45" fill="#D79A4A"/><ellipse cx="410" cy="172" rx="75" ry="40" fill="#C98B3C"/><path d="M170 160 l30 -12 M290 148 l30 -12 M385 162 l28 -12" stroke="#8a5a1e" stroke-width="5" stroke-linecap="round"/>
+</svg>

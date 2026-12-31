@@ -1,0 +1,40 @@
+﻿<%@ Master Language="C#" CodeFile="Site.master.cs" Inherits="SiteMaster" %>
+<!DOCTYPE html>
+<html lang="en">
+<head runat="server">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title></title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="<%= Large ? "large" : "" %>" id="top">
+<header class="masthead">
+  <!-- Image + image map: clicking the logo (or its tagline area) opens About us -->
+  <img src="images/logo.svg" alt="Sufra logo" width="360" height="120" usemap="#logomap">
+  <map name="logomap">
+    <area shape="circle" coords="60,60,36" href="about.aspx" alt="About Sufra">
+    <area shape="rect" coords="110,30,350,100" href="about.aspx" alt="About Sufra">
+  </map>
+  <nav aria-label="Main menu"><ul class="menu">
+<li><a href="Default.aspx" class="<%= Active("Default") %>">Home</a></li>
+<li><a href="about.aspx" class="<%= Active("about") %>">About us</a></li>
+<% if (P.IsLoggedIn) { %><li><a href="profile.aspx" class="<%= Active("profile") %>">My profile</a></li><% } %>
+<% if (P.IsLoggedIn) { %><li><a href="logout.aspx" class="<%= Active("logout") %>">Log out</a></li><% } %>
+<% if (!P.IsLoggedIn) { %><li><a href="login.aspx" class="<%= Active("login") %>">Log in</a></li><% } %>
+<% if (!P.IsLoggedIn) { %><li><a href="signup.aspx" class="<%= Active("signup") %>">Sign up</a></li><% } %>
+<li><a href="contact.aspx" class="<%= Active("contact") %>">Contact us</a></li>
+<li><a href="feedback.aspx" class="<%= Active("feedback") %>">Feedback</a></li>
+<li><a href="policy.aspx" class="<%= Active("policy") %>">Policy</a></li>
+<li><a href="search.aspx" class="<%= Active("search") %>">Search</a></li>
+</ul></nav>
+  <% if (P.IsLoggedIn) { %><span class="who">Hi, <%: Session["UserName"] %></span><% } %>
+  <button type="button" id="themeBtn" onclick="changeTextSize()"><%= Large ? "Normal text" : "Larger text" %></button>
+</header>
+<main class="wrap">
+<% if (FlashText != null) { %><p class="flash <%= FlashOk ? "ok" : "bad" %>" role="status"><%: FlashText %></p><% } %>
+<asp:ContentPlaceHolder ID="Main" runat="server" />
+</main>
+<footer class="foot"><p>&copy; 2026 Sufra – CPIS-358 Assignment 3 | <a href="#top">Back to top</a> | <a href="policy.aspx#refund">Refund policy</a></p></footer>
+<script src="script.js"></script>
+</body>
+</html>

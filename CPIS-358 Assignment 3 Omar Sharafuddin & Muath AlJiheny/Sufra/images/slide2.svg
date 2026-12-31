@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300" role="img" aria-label="Dates and fruit">
+<rect width="600" height="300" fill="#8E2A3B"/>
+<text x="300" y="55" text-anchor="middle" font-family="Georgia,serif" font-size="32" fill="#E8B04A">Dates and fruit</text>
+<ellipse cx="300" cy="225" rx="230" ry="40" fill="#F6EFDD"/>
+<circle cx="190" cy="185" r="26" fill="#5a2d1a"/><circle cx="245" cy="175" r="26" fill="#6b3720"/><circle cx="305" cy="185" r="26" fill="#5a2d1a"/><circle cx="365" cy="175" r="30" fill="#E8B04A"/><circle cx="420" cy="190" r="26" fill="#d9534f"/><path d="M365 145 q8 -18 20 -20" stroke="#2F4A3A" stroke-width="5" fill="none"/>
+</svg>
